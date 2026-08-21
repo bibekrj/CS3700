@@ -4,21 +4,21 @@
 
 ## Instructor Information  
 - **Instructor:** Bibek Raj Joshi 
-- **Email:** [bibek.joshi@wright.edu]  
-- **Office Hours:** Tuesdays (11:00 AM – 12:00 PM & 3:00 PM - 4:00 PM), Thursday (2:00 PM - 4:00 PM)
-- **Location:** Russ 331
+- **Email:** <bibek.joshi@wright.edu>
+- **Office Hours:** Mondays, Tuesdays, Wednesdays, & Thursday 11:30 AM – 12:30 PM  
+- **Location:** Russ Engineering Center RC 331
 
 ---
 
 ## Schedule Information  
 - **Class Schedule:** Monday, Wednesday & Friday, 10:10 AM - 11:05 AM
 - **Exam Schedule:** TBD
-- **Location:** Russ 152C
+- **Location:** Russ 150
 
 ---
 
 ## Course Description  
-This course introduces the fundamental concepts of database systems with an emphasis on data modeling and relational design. Topics include conceptual modeling using Entity-Relationship (ER) diagrams, relational schema design, SQL programming, normalization, transactions, integrity constraints, indexing, security, and an introduction to non-relational databases. Students will design, implement, and query relational databases in the context of real-world applications.
+This course introduces the fundamental concepts of database systems with an emphasis on data modeling and relational design. Topics include the role and historical development of database management systems and logical data models, conceptual modeling using Entity-Relationship (ER) diagrams, relational schema design, SQL programming, normalization, transactions, integrity constraints, indexing, security, basic database administration, stored procedures and triggers, enterprise database systems, and an introduction to non-relational databases. Students will design, implement, administer, and query relational databases in the context of real-world and enterprise applications.
 
 ---
 
@@ -40,6 +40,7 @@ Students will be provided with online reference material throughout the course. 
 ---
 
 ## Software  
+- **[MariaDB/Mysql](https://mariadb.org/)**
 
 - **[DBeaver](https://dbeaver.io/)**
 
@@ -93,7 +94,7 @@ If you have personal concerns about grading, course progress, or extension reque
 ---
 
 ## Attendance Policy  
-Attendance is mandatory and will be recorded periodically.This is an in-person course, you are expected to attend all sessions. If you miss class due to illness or personal reasons, you are responsible for catching up on material and practice activities and providing early notice when possible.
+Attendance is mandatory and will be recorded periodically. This is an in-person course, you are expected to attend all sessions. If you miss class due to illness or personal reasons, you are responsible for catching up on material and practice activities and providing early notice when possible.
 
 ---
 
@@ -144,12 +145,14 @@ All work submitted must be original. Any external sources must be properly cited
 Upon successful completion of this course, students will be able to:
 
 - Explain the role of database systems in modern software applications.
-- Develop conceptual data models using Entity-Relationship (ER) diagrams.
+- Describe the historical development of database management systems and logical data models.
+- Develop conceptual data models using Entity-Relationship (ER) diagrams to capture the information requirements of an enterprise.
 - Translate conceptual data models into relational schemas.
 - Design normalized database schemas using formal normalization techniques.
 - Create, modify, and query relational databases using SQL.
 - Apply integrity constraints and transactions to ensure data correctness.
 - Analyze basic performance and security considerations
+- Demonstrate the use of stored procedures and triggers in a client/server database environment.
 - Evaluate when relational vs NoSQL databases should be used
 
 ---
@@ -165,6 +168,8 @@ Upon successful completion of this course, students will be able to:
 - Motivation for database systems
 - Database versus DBMS
 - File systems versus database systems
+- Historical development of database management systems
+- Evolution of logical data models, including hierarchical, network, relational, and modern non-relational models
 - Overview of DBMS architecture and users
 - Introduction to the database design process
 
@@ -233,6 +238,10 @@ Upon successful completion of this course, students will be able to:
 - `IN` and `EXISTS`
 - Correlated subqueries
 - Query formulation strategies
+- Introduction to stored procedures
+- Introduction to database triggers
+- Creating and using stored procedures and triggers in MySQL
+- Role of stored procedures and triggers in client/server database applications
 
 ### **Week 13 — Transactions, Performance, and Security**
 - Transactions and ACID properties
@@ -246,12 +255,16 @@ Upon successful completion of this course, students will be able to:
 - Motivation for non-relational databases
 - Overview of document, key-value, and column-store systems
 - Tradeoffs between relational and NoSQL systems (conceptual)
+- Role of relational and non-relational database systems in enterprise applications
+- Database systems supporting enterprise information needs and applications
 
-### **Week 15 — Project Presentations and Final Review**
-- Project demonstrations and presentations
+### **Week 15 — Final Exam and Review**
 - Comprehensive course review and final exam preparation
+- Review and integration of database design, SQL, transactions, administration, security, and enterprise database concepts
 
 ---
 
 ## Final Project  
-TBD
+Release and Submission timeline: TBD
+
+The final project will require students to apply the database design and implementation process in the context of a real-world or enterprise application. Project work may include requirements analysis, ER modeling, relational schema design, normalization, SQL implementation and querying, integrity constraints, transactions, and appropriate security and administration considerations.
